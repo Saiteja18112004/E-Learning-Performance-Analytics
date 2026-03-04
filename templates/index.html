@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>E-Learning Performance Analytics</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<span class="navbar-brand fw-bold">
+E-Learning Performance Analytics
+</span>
+</div>
+</nav>
+
+
+<!-- Hero Section -->
+
+<section class="hero-section text-center text-white">
+
+<div class="container">
+
+<h1 class="display-5 fw-bold mb-3">
+Data-Driven Insights for E-Learning Platforms
+</h1>
+
+<p class="lead">
+Analyze student performance, course engagement, and learning outcomes using interactive analytics dashboards.
+</p>
+
+<a href="/dashboard" class="btn btn-primary btn-lg mt-3">
+Open Analytics Dashboard
+</a>
+
+</div>
+
+</section>
+
+
+<!-- KPI Cards -->
+
+<div class="container mt-5">
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card shadow-sm text-center">
+
+<div class="card-body">
+
+<h5 class="card-title text-muted">
+Total Students
+</h5>
+
+<h2 class="fw-bold">
+{{total_students}}
+</h2>
+
+<p class="text-secondary">
+Active learners in the platform
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card shadow-sm text-center">
+
+<div class="card-body">
+
+<h5 class="card-title text-muted">
+Average Quiz Score
+</h5>
+
+<h2 class="fw-bold text-success">
+{{avg_score}}%
+</h2>
+
+<p class="text-secondary">
+Overall academic performance
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card shadow-sm text-center">
+
+<div class="card-body">
+
+<h5 class="card-title text-muted">
+Course Completion Rate
+</h5>
+
+<h2 class="fw-bold text-primary">
+{{completion_rate}}%
+</h2>
+
+<p class="text-secondary">
+Students successfully finishing courses
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Feature Section -->
+
+<section class="container mt-5">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h3 class="fw-bold mb-3">
+Powerful Learning Analytics
+</h3>
+
+<p class="text-secondary">
+
+This analytics system helps institutions evaluate learning outcomes by visualizing course engagement,
+student progress, and performance trends. The dashboard enables educators to make data-driven decisions
+that improve student success and course quality.
+
+</p>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
+width="200">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white text-center mt-5 p-3">
+
+<p class="mb-0">
+E-Learning Performance Analytics Dashboard
+</p>
+
+</footer>
+
+
+</body>
+
+</html>

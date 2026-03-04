@@ -1,0 +1,11 @@
+Student_ID,Course,Time_Spent,Quiz_Score,Assignment_Score,Completion,Login_Frequency
+101,Python,15,78,85,Completed,12
+102,Data Analytics,10,65,70,Not Completed,7
+103,SQL,20,88,90,Completed,15
+104,Python,12,72,75,Completed,9
+105,Machine Learning,25,91,93,Completed,18
+106,Data Analytics,8,60,65,Not Completed,6
+107,SQL,14,80,82,Completed,11
+108,Python,18,86,88,Completed,14
+109,Machine Learning,22,90,92,Completed,16
+110,Data Analytics,9,67,70,Not Completed,7

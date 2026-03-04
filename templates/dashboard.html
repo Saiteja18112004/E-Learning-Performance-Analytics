@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>E-Learning Analytics Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+
+<body>
+
+<!-- Gradient Header -->
+
+<header class="dashboard-header text-white">
+
+<div class="container">
+
+<div class="d-flex justify-content-between align-items-center">
+
+<h3 class="fw-bold">E-Learning Performance Dashboard</h3>
+
+<a href="/" class="btn btn-light btn-sm">
+Home
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+<div class="container mt-4">
+
+
+<!-- KPI CARDS -->
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card analytics-card shadow">
+
+<div class="card-body text-center">
+
+<h6 class="text-muted">Courses Analyzed</h6>
+
+<h2 class="fw-bold">{{ labels|length }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card analytics-card shadow">
+
+<div class="card-body text-center">
+
+<h6 class="text-muted">Top Students Displayed</h6>
+
+<h2 class="fw-bold">{{ top_students|length }}</h2>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card analytics-card shadow">
+
+<div class="card-body text-center">
+
+<h6 class="text-muted">Analytics Insights</h6>
+
+<h2 class="fw-bold text-success">Active</h2>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CHART SECTION -->
+
+<div class="row mt-4 g-4">
+
+<div class="col-lg-6">
+
+<div class="card chart-card shadow">
+
+<div class="card-body">
+
+<h5 class="chart-title">
+📊 Average Score by Course
+</h5>
+
+<canvas id="courseChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-6">
+
+<div class="card chart-card shadow">
+
+<div class="card-body">
+
+<h5 class="chart-title">
+🥧 Course Completion Rate
+</h5>
+
+<canvas id="completionChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="row mt-4">
+
+<div class="col-lg-12">
+
+<div class="card chart-card shadow">
+
+<div class="card-body">
+
+<h5 class="chart-title">
+📈 Learning Time vs Quiz Score
+</h5>
+
+<canvas id="timeChart"></canvas>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- STUDENT TABLE -->
+
+<div class="row mt-5">
+
+<div class="col-lg-12">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h4 class="mb-3">
+🏆 Top Performing Students
+</h4>
+
+<table class="table table-hover">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Student ID</th>
+
+<th>Course</th>
+
+<th>Quiz Score</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for student in top_students %}
+
+<tr>
+
+<td>{{student.Student_ID}}</td>
+
+<td>{{student.Course}}</td>
+
+<td class="fw-bold text-success">
+{{student.Quiz_Score}}
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- DATA FOR JS -->
+
+<div id="data-container"
+
+data-labels='{{labels | safe}}'
+data-values='{{values | safe}}'
+data-completion-labels='{{completion_labels | safe}}'
+data-completion-values='{{completion_values | safe}}'
+data-time='{{time_spent | safe}}'
+data-scores='{{quiz_scores | safe}}'
+
+></div>
+
+
+<script src="/static/js/charts.js"></script>
+
+</body>
+
+</html>
